@@ -5,7 +5,7 @@ This is the place where everything's sheet:
 * You won't find any single useful thing here
 * This is bullshit
 
-See [[here|Contributing]] to check ways of contributing.
+See [[here|Contributing#]] to check ways of contributing.
 
 ***
 
