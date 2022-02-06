@@ -5,8 +5,7 @@ This is the place where everything's sheet:
 * You won't find any single useful thing here
 * This is bullshit
 
-[Twitter](https://twitter.com/herestrin)
-
+[[Contributing]]
 
 ***
 
